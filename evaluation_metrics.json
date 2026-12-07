@@ -1,0 +1,5 @@
+{
+  "rule_based_micro_f1": 0.24817518248175183,
+  "tf_idf_lr_micro_f1": 0.6783625730994152,
+  "fine_tuned_flan_t5_loss": 0.22
+}
