@@ -1,0 +1,2324 @@
+{
+  "test_sample": [
+    {
+      "example_id": "SCND_G002_01",
+      "category": "ordinary",
+      "text": "Take the shortest route.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "distance",
+            "operator": "minimize",
+            "strength": "strong"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G002_02",
+      "category": "ordinary",
+      "text": "I want to cover as little distance as possible.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "distance",
+            "operator": "minimize",
+            "strength": "strong"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"distance\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "distance",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G002_03",
+      "category": "ordinary",
+      "text": "Show me the route with the fewest kilometres.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "distance",
+            "operator": "minimize",
+            "strength": "strong"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G002_04",
+      "category": "ordinary",
+      "text": "Distance matters most to me.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "distance",
+            "operator": "minimize",
+            "strength": "strong"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G002_05",
+      "category": "ordinary",
+      "text": "Find the shortest way there.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "distance",
+            "operator": "minimize",
+            "strength": "strong"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"travel_time\",\"operator\":\"minimize\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "travel_time",
+            "operator": "minimize",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G004_01",
+      "category": "ordinary",
+      "text": "I am driving today.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": "drive"
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G004_02",
+      "category": "ordinary",
+      "text": "I will be going by car.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": "drive"
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"car_accessibility\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "car_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": false,
+      "parse_error": null,
+      "schema_errors": [
+        "'car_accessibility' is not one of ['active_incidents', 'confirmed_closures', 'congestion', 'cycling_infrastructure', 'distance', 'evidence_freshness', 'evidence_reliability', 'flooding', 'highways', 'historical_crash_risk', 'hospital_accessibility', 'live_traffic_evidence', 'main_roads', 'pedestrian_crossings', 'pedestrian_infrastructure', 'personal_security_incidents', 'police_accessibility', 'road_surface', 'roadworks', 'shade', 'steep_roads', 'street_lighting', 'surrounding_activity', 'tolls', 'transit_transfers', 'travel_time', 'wheelchair_accessibility']"
+      ]
+    },
+    {
+      "example_id": "SCND_G004_03",
+      "category": "ordinary",
+      "text": "Plan this as a car journey.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": "drive"
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G004_04",
+      "category": "ordinary",
+      "text": "I'm taking my car for this trip.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": "drive"
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_G004_05",
+      "category": "ordinary",
+      "text": "This is a driving route.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": "drive"
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"road_surface\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "road_surface",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    }
+  ],
+  "challenge": [
+    {
+      "example_id": "SCND_C001_01",
+      "category": "contextual_counterfactual",
+      "text": "I am unfamiliar with this neighbourhood.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": "low",
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [
+          {
+            "criterion": "evidence_reliability",
+            "operator": "prefer",
+            "requires_confirmation": true
+          },
+          {
+            "criterion": "main_roads",
+            "operator": "prefer",
+            "requires_confirmation": true
+          }
+        ],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"day\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C001_02",
+      "category": "contextual_counterfactual",
+      "text": "I am unfamiliar with this neighbourhood.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": "low",
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [
+          {
+            "criterion": "evidence_reliability",
+            "operator": "prefer",
+            "requires_confirmation": true
+          },
+          {
+            "criterion": "main_roads",
+            "operator": "prefer",
+            "requires_confirmation": true
+          },
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "requires_confirmation": true
+          }
+        ],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"night\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "night",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C002_01",
+      "category": "contextual_counterfactual",
+      "text": "I am travelling alone.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": "alone",
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"day\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"travel_time\",\"operator\":\"minimize\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "travel_time",
+            "operator": "minimize",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C002_02",
+      "category": "contextual_counterfactual",
+      "text": "I am travelling alone.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": "alone",
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "requires_confirmation": true
+          },
+          {
+            "criterion": "surrounding_activity",
+            "operator": "prefer",
+            "requires_confirmation": true
+          }
+        ],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"night\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"travel_time\",\"operator\":\"minimize\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "night",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "travel_time",
+            "operator": "minimize",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C003_01",
+      "category": "contextual_counterfactual",
+      "text": "I would prefer well-lit roads.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"day\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C003_02",
+      "category": "contextual_counterfactual",
+      "text": "I would prefer well-lit roads.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"night\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "night",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C004_01",
+      "category": "contextual_counterfactual",
+      "text": "Keep my earlier preferences.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          },
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"hospital_accessibility\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C004_02",
+      "category": "contextual_counterfactual",
+      "text": "Keep my earlier preferences.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "main_roads",
+            "operator": "prefer",
+            "strength": "normal"
+          },
+          {
+            "criterion": "congestion",
+            "operator": "avoid",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"main_roads\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "main_roads",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C005_01",
+      "category": "contextual_counterfactual",
+      "text": "Make the limit 10 instead.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [
+          {
+            "type": "detour",
+            "operator": "max",
+            "value": 10,
+            "unit": "min"
+          }
+        ],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"travel_time\",\"operator\":\"minimize\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "travel_time",
+            "operator": "minimize",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C005_02",
+      "category": "contextual_counterfactual",
+      "text": "Make the limit 10 instead.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [
+          {
+            "type": "detour",
+            "operator": "max",
+            "value": 10,
+            "unit": "km"
+          }
+        ],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"detour\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "detour",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": false,
+      "parse_error": null,
+      "schema_errors": [
+        "'detour' is not one of ['active_incidents', 'confirmed_closures', 'congestion', 'cycling_infrastructure', 'distance', 'evidence_freshness', 'evidence_reliability', 'flooding', 'highways', 'historical_crash_risk', 'hospital_accessibility', 'live_traffic_evidence', 'main_roads', 'pedestrian_crossings', 'pedestrian_infrastructure', 'personal_security_incidents', 'police_accessibility', 'road_surface', 'roadworks', 'shade', 'steep_roads', 'street_lighting', 'surrounding_activity', 'tolls', 'transit_transfers', 'travel_time', 'wheelchair_accessibility']"
+      ]
+    },
+    {
+      "example_id": "SCND_C006_01",
+      "category": "contextual_counterfactual",
+      "text": "I do not need hospitals nearby.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "no_preference",
+            "strength": "none"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"day\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"hospital_accessibility\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C006_02",
+      "category": "contextual_counterfactual",
+      "text": "I do not need hospitals nearby.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "no_preference",
+            "strength": "none"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"night\",\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"hospital_accessibility\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "night",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C007_01",
+      "category": "contextual_counterfactual",
+      "text": "Actually, I will go in daylight.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C007_02",
+      "category": "contextual_counterfactual",
+      "text": "Actually, I will go in daylight.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"hospital_accessibility\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C008_01",
+      "category": "contextual_counterfactual",
+      "text": "Find a route for my walk.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": "walk"
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C008_02",
+      "category": "contextual_counterfactual",
+      "text": "Find a route for my walk.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": "walk"
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [
+          {
+            "criterion": "flooding",
+            "operator": "avoid",
+            "requires_confirmation": true
+          },
+          {
+            "criterion": "road_surface",
+            "operator": "prefer",
+            "requires_confirmation": true
+          }
+        ],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C009_01",
+      "category": "contextual_counterfactual",
+      "text": "Yes, that sounds right.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C009_02",
+      "category": "contextual_counterfactual",
+      "text": "Yes, that sounds right.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "police_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"police_accessibility\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "police_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C010_01",
+      "category": "contextual_counterfactual",
+      "text": "I am ready to go.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"day\",\"departure_text\":\"tomorrow\",\"area_familiarity\":\"low\",\"companions\":\"low\",\"urgency\":\"low\",\"journey_purpose\":\"refine_preferences\",\"reported_weather\":\"normal\",\"mobility_need\":\"drive\",\"mode\":\"drive\"} ,\"explicit_preferences\":[{ \"criterion\":\"travel_time\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":\"Do you mean a lot?\"}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": "tomorrow",
+          "area_familiarity": "low",
+          "companions": "low",
+          "urgency": "low",
+          "journey_purpose": "refine_preferences",
+          "reported_weather": "normal",
+          "mobility_need": "drive",
+          "mode": "drive"
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "travel_time",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": "Do you mean a lot?"
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C010_02",
+      "category": "contextual_counterfactual",
+      "text": "I am ready to go.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": true,
+          "issues": [
+            "missing_destination"
+          ],
+          "question": "Where would you like to go?"
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":\"day\",\"departure_text\":\"tomorrow\",\"area_familiarity\":\"low\",\"companions\":\"low\",\"urgency\":\"low\",\"journey_purpose\":\"refine_preferences\",\"reported_weather\":\"normal\",\"mobility_need\":\"drive\",\"mode\":\"drive\"} ,\"explicit_preferences\":[{ \"criterion\":\"travel_time\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":\"Do you mean a lot?\"}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": "day",
+          "departure_text": "tomorrow",
+          "area_familiarity": "low",
+          "companions": "low",
+          "urgency": "low",
+          "journey_purpose": "refine_preferences",
+          "reported_weather": "normal",
+          "mobility_need": "drive",
+          "mode": "drive"
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "travel_time",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": "Do you mean a lot?"
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C011_01",
+      "category": "contextual_counterfactual",
+      "text": "Do not use any confirmed closed roads.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "confirmed_closures",
+            "operator": "exclude",
+            "strength": "hard"
+          }
+        ],
+        "hard_constraints": [
+          {
+            "type": "criterion",
+            "criterion": "confirmed_closures",
+            "operator": "exclude"
+          }
+        ],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"confirmed_closed_roads\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "confirmed_closed_roads",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": false,
+      "parse_error": null,
+      "schema_errors": [
+        "'confirmed_closed_roads' is not one of ['active_incidents', 'confirmed_closures', 'congestion', 'cycling_infrastructure', 'distance', 'evidence_freshness', 'evidence_reliability', 'flooding', 'highways', 'historical_crash_risk', 'hospital_accessibility', 'live_traffic_evidence', 'main_roads', 'pedestrian_crossings', 'pedestrian_infrastructure', 'personal_security_incidents', 'police_accessibility', 'road_surface', 'roadworks', 'shade', 'steep_roads', 'street_lighting', 'surrounding_activity', 'tolls', 'transit_transfers', 'travel_time', 'wheelchair_accessibility']"
+      ]
+    },
+    {
+      "example_id": "SCND_C011_02",
+      "category": "contextual_counterfactual",
+      "text": "Do not use any confirmed closed roads.",
+      "gold": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "confirmed_closures",
+            "operator": "exclude",
+            "strength": "hard"
+          }
+        ],
+        "hard_constraints": [
+          {
+            "type": "criterion",
+            "criterion": "confirmed_closures",
+            "operator": "exclude"
+          }
+        ],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"confirmed_closed_roads\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "confirmed_closed_roads",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": false,
+      "parse_error": null,
+      "schema_errors": [
+        "'confirmed_closed_roads' is not one of ['active_incidents', 'confirmed_closures', 'congestion', 'cycling_infrastructure', 'distance', 'evidence_freshness', 'evidence_reliability', 'flooding', 'highways', 'historical_crash_risk', 'hospital_accessibility', 'live_traffic_evidence', 'main_roads', 'pedestrian_crossings', 'pedestrian_infrastructure', 'personal_security_incidents', 'police_accessibility', 'road_surface', 'roadworks', 'shade', 'steep_roads', 'street_lighting', 'surrounding_activity', 'tolls', 'transit_transfers', 'travel_time', 'wheelchair_accessibility']"
+      ]
+    },
+    {
+      "example_id": "SCND_C012_01",
+      "category": "contextual_counterfactual",
+      "text": "I can accept two extra kilometres.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [
+          {
+            "type": "detour",
+            "operator": "max",
+            "value": 2,
+            "unit": "km"
+          }
+        ],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"hospital_accessibility\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "hospital_accessibility",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    },
+    {
+      "example_id": "SCND_C012_02",
+      "category": "contextual_counterfactual",
+      "text": "I can accept two extra kilometres.",
+      "gold": {
+        "intent": "refine_preferences",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          },
+          {
+            "criterion": "roadworks",
+            "operator": "avoid",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [
+          {
+            "type": "detour",
+            "operator": "max",
+            "value": 2,
+            "unit": "km"
+          }
+        ],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "raw_output": "{ \"intent\":\"plan_route\",\"context\":{ \"time_of_day\":null,\"departure_text\":null,\"area_familiarity\":null,\"companions\":null,\"urgency\":null,\"journey_purpose\":null,\"reported_weather\":null,\"mobility_need\":null,\"mode\":null} ,\"explicit_preferences\":[{ \"criterion\":\"street_lighting\",\"operator\":\"prefer\",\"strength\":\"normal\"} ],\"hard_constraints\":[],\"suggested_preferences\":[],\"removed_preferences\":[],\"clarification\":{ \"required\":false,\"issues\":[],\"question\":null}}",
+      "parsed": {
+        "intent": "plan_route",
+        "context": {
+          "time_of_day": null,
+          "departure_text": null,
+          "area_familiarity": null,
+          "companions": null,
+          "urgency": null,
+          "journey_purpose": null,
+          "reported_weather": null,
+          "mobility_need": null,
+          "mode": null
+        },
+        "explicit_preferences": [
+          {
+            "criterion": "street_lighting",
+            "operator": "prefer",
+            "strength": "normal"
+          }
+        ],
+        "hard_constraints": [],
+        "suggested_preferences": [],
+        "removed_preferences": [],
+        "clarification": {
+          "required": false,
+          "issues": [],
+          "question": null
+        }
+      },
+      "json_valid": true,
+      "schema_valid": true,
+      "parse_error": null,
+      "schema_errors": []
+    }
+  ]
+}
