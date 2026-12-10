@@ -1,0 +1,29 @@
+{
+  "artifact_version": "m02_v2",
+  "created_at_utc": "2026-12-08T22:53:36.896042+00:00",
+  "base_model": "google/flan-t5-small",
+  "scnd_schema_version": "0.1",
+  "prompt_prefix": "Parse SAFER navigation context and preferences to SCND JSON.",
+  "prompt_template": "{prompt_prefix} UI={ui_json} SYS={sys_json} History={history_str} Request={text}",
+  "target_keys": [
+    "intent",
+    "context",
+    "explicit_preferences",
+    "hard_constraints",
+    "suggested_preferences",
+    "removed_preferences",
+    "clarification"
+  ],
+  "added_tokens": [
+    "{",
+    "}"
+  ],
+  "max_source_length": 512,
+  "max_new_tokens": 384,
+  "generation_kwargs": {
+    "max_new_tokens": 384,
+    "num_beams": 2,
+    "early_stopping": true,
+    "do_sample": false
+  }
+}

@@ -1,5 +1,104 @@
 {
-  "rule_based_micro_f1": 0.24817518248175183,
-  "tf_idf_lr_micro_f1": 0.6783625730994152,
-  "fine_tuned_flan_t5_loss": 0.22
+  "artifact_version": "m02_v2",
+  "base_model": "google/flan-t5-small",
+  "precision": "bf16",
+  "seed": 42,
+  "best_eval_loss": 0.1117,
+  "final_train_loss": 0.0475,
+  "baselines": {
+    "rule_based_val_micro_f1": 0.2973,
+    "rule_based_test_micro_f1": 0.2353,
+    "tf_idf_lr_val_micro_f1": 0.7117,
+    "tf_idf_lr_test_micro_f1": 0.648
+  },
+  "flan_t5_small": {
+    "validation": {
+      "split": "validation",
+      "count": 95,
+      "json_valid_rate": 1.0,
+      "schema_valid_rate": 0.9789,
+      "intent_accuracy": 0.8947,
+      "explicit_pref_criterion_micro_f1": 0.4181,
+      "explicit_pref_exact_tuple_micro_f1": 0.339,
+      "hard_constraints_micro_f1": 0.0,
+      "removed_preferences_micro_f1": 1.0,
+      "clarification_required_f1": 0.0
+    },
+    "test": {
+      "split": "test",
+      "count": 105,
+      "json_valid_rate": 1.0,
+      "schema_valid_rate": 0.9619,
+      "intent_accuracy": 0.8571,
+      "explicit_pref_criterion_micro_f1": 0.4945,
+      "explicit_pref_exact_tuple_micro_f1": 0.3077,
+      "hard_constraints_micro_f1": 0.0,
+      "removed_preferences_micro_f1": 1.0,
+      "clarification_required_f1": 0.0
+    },
+    "context_challenge": {
+      "split": "context_challenge",
+      "count": 24,
+      "json_valid_rate": 1.0,
+      "schema_valid_rate": 0.875,
+      "intent_accuracy": 0.5833,
+      "explicit_pref_criterion_micro_f1": 0.5854,
+      "explicit_pref_exact_tuple_micro_f1": 0.4878,
+      "hard_constraints_micro_f1": 0.0,
+      "removed_preferences_micro_f1": 1.0,
+      "clarification_required_f1": 0.0
+    }
+  },
+  "loss_history": {
+    "train_epochs": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0
+    ],
+    "train_losses": [
+      2.0102,
+      0.4472,
+      0.1773,
+      0.1179,
+      0.092,
+      0.0764,
+      0.0659,
+      0.058,
+      0.0503,
+      0.0475
+    ],
+    "eval_epochs": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      10.0
+    ],
+    "eval_losses": [
+      0.5707,
+      0.1853,
+      0.1366,
+      0.1144,
+      0.1158,
+      0.1117,
+      0.116,
+      0.1143,
+      0.1161,
+      0.116,
+      0.1117
+    ]
+  }
 }
